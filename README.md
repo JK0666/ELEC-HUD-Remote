@@ -82,6 +82,10 @@ On Hades 3.0, switch upscaling live. Adjust Dolby Vision shadows and highlights 
 <details>
 <summary><strong>Screenshots</strong></summary>
 
+**Hades 3.0 picture settings · HUD 1.5.0**
+
+<a href="screenshots/picture-settings.png"><img src="screenshots/picture-settings.png" alt="Live upscaling, Dolby Vision and HDR10 controls" width="320"></a>
+
 **Remote and hardware**
 
 <a href="screenshots/remote.png"><img src="screenshots/remote.png" alt="Remote and hardware" width="320"></a>
