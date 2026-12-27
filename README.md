@@ -2,33 +2,13 @@
 
 **v1.4.3.2 · CoreELEC / LibreELEC**
 
-用手機查看幀率、掉幀和緩衝情況，毋須長開 Hades 的畫面資訊欄（OSD），減少額外繪圖負擔。
+Monitor Kodi playback from a phone or computer. Check frame rate, dropped frames and buffering without keeping the Hades on-screen display open, reducing GPU overhead.
 
-[介紹 · Overview](https://jk0666.github.io/repository.jk0666/ELEC-HUD-Remote.html) · [插件庫 · Add-ons](https://jk0666.github.io/repository.jk0666/) · [歷史版本 · History](https://jk0666.github.io/repository.jk0666/ELEC-HUD-Remote.html#history)
+[Overview](https://jk0666.github.io/repository.jk0666/ELEC-HUD-Remote.html) · [Add-ons](https://jk0666.github.io/repository.jk0666/) · [Previous versions](https://jk0666.github.io/repository.jk0666/ELEC-HUD-Remote.html#history)
 
-## 下載 · Download
+## Download
 
-**[ELEC HUD Remote ↓](https://jk0666.github.io/repository.jk0666/service.le.monitor/service.le.monitor-1.4.3.2.zip)** · [Roon 插件 · Roon add-on](https://jk0666.github.io/repository.jk0666/Roon-Remote-for-Kodi.html)
-
-## 使用指南 · Setup
-
-<details open>
-<summary><strong>繁體中文</strong></summary>
-
-1. 在 Kodi 從插件庫安裝 **ELEC Hud Monitor**，或選「從 ZIP 檔案安裝」。
-2. 手機或電腦連上同一個可信內網，在瀏覽器輸入 `http://主機IP:8766`。毋須另裝 App。請勿將此連接埠開放至互聯網。
-
-### 主要功能
-
-- 查看播放資訊、CPU、GPU 和記憶體用量。實際讀數視硬件和驅動而定。
-- 瀏覽 Kodi、Emby 媒體庫及網盤，管理音樂待播清單，切換播放裝置。
-- 配合 Roon 插件遙控音樂，亦支援 Harmony 控制。
-
-**即時音樂頻譜** · 隨附模組僅適用於 CoreELEC 21 ARMv7 及 LibreELEC 22 x86-64。
-
-**測試及用戶回饋機型** · Intel NUC 11、MINISFORUM UM780 XTX、Ugoos AM6B+、RK3588／RK3588S、PS5。各機型驗證範圍不同。
-
-</details>
+**[ELEC HUD Remote ↓](https://jk0666.github.io/repository.jk0666/service.le.monitor/service.le.monitor-1.4.3.2.zip)** · [Roon add-on](https://jk0666.github.io/repository.jk0666/Roon-Remote-for-Kodi.html)
 
 <details>
 <summary><strong>简体中文</strong></summary>
@@ -51,14 +31,31 @@
 </details>
 
 <details>
-<summary><strong>English</strong></summary>
+<summary><strong>繁體中文</strong></summary>
 
-Check frame rate, dropped frames and buffering on your phone. Keeping the Hades on-screen display off reduces its rendering overhead.
+用手機查看幀率、掉幀和緩衝情況，毋須長開 Hades 的畫面資訊欄（OSD），減少額外繪圖負擔。
+
+1. 在 Kodi 從插件庫安裝 **ELEC Hud Monitor**，或選「從 ZIP 檔案安裝」。
+2. 手機或電腦連上同一個可信內網，在瀏覽器輸入 `http://主機IP:8766`。毋須另裝 App。請勿將此連接埠開放至互聯網。
+
+### 主要功能
+
+- 查看播放資訊、CPU、GPU 和記憶體用量。實際讀數視硬件和驅動而定。
+- 瀏覽 Kodi、Emby 媒體庫及網盤，管理音樂待播清單，切換播放裝置。
+- 配合 Roon 插件遙控音樂，亦支援 Harmony 控制。
+
+**即時音樂頻譜** · 隨附模組僅適用於 CoreELEC 21 ARMv7 及 LibreELEC 22 x86-64。
+
+**測試及用戶回饋機型** · Intel NUC 11、MINISFORUM UM780 XTX、Ugoos AM6B+、RK3588／RK3588S、PS5。各機型驗證範圍不同。
+
+</details>
+
+## Setup
 
 1. Install **ELEC Hud Monitor** from the Kodi repository or choose **Install from zip file**.
 2. On a phone or computer on the same trusted LAN, open `http://DEVICE-IP:8766` in a browser. No separate app is required. Keep this port off the public internet.
 
-### Features
+## Features
 
 - View playback details and CPU, GPU and memory usage. Metrics depend on hardware and drivers.
 - Browse Kodi and Emby libraries, access cloud storage, manage the music queue and switch devices.
@@ -68,33 +65,31 @@ Check frame rate, dropped frames and buffering on your phone. Keeping the Hades 
 
 **Tested or reported by users** · Intel NUC 11, MINISFORUM UM780 XTX, Ugoos AM6B+, RK3588/RK3588S and PS5. Test coverage varies by device.
 
-</details>
-
-介面語言 · English / 繁體中文 / 简体中文
+**Interface languages** · English, Traditional Chinese and Simplified Chinese
 
 <details>
-<summary><strong>畫面預覽 · Screenshots</strong></summary>
+<summary><strong>Screenshots</strong></summary>
 
-**遙控與系統監控 · Remote and hardware**
+**Remote and hardware**
 
-<a href="screenshots/remote.png"><img src="screenshots/remote.png" alt="遙控與系統監控 · Remote and hardware" width="320"></a>
+<a href="screenshots/remote.png"><img src="screenshots/remote.png" alt="Remote and hardware" width="320"></a>
 
-**播放與 Dolby Vision · Playback**
+**Playback and Dolby Vision**
 
-<a href="screenshots/playback.png"><img src="screenshots/playback.png" alt="播放與 Dolby Vision · Playback" width="320"></a>
+<a href="screenshots/playback.png"><img src="screenshots/playback.png" alt="Playback and Dolby Vision" width="320"></a>
 
-**音樂與即時頻譜 · Music spectrum**
+**Music spectrum**
 
-<a href="screenshots/music.png"><img src="screenshots/music.png" alt="音樂與即時頻譜 · Music spectrum" width="320"></a>
+<a href="screenshots/music.png"><img src="screenshots/music.png" alt="Music spectrum" width="320"></a>
 
-**網盤 · Cloud storage**
+**Cloud storage**
 
-<a href="screenshots/cloud.png"><img src="screenshots/cloud.png" alt="網盤 · Cloud storage" width="320"></a>
+<a href="screenshots/cloud.png"><img src="screenshots/cloud.png" alt="Cloud storage" width="320"></a>
 
 </details>
 
 ---
 
-[返回插件庫 · All add-ons](https://jk0666.github.io/repository.jk0666/) · [專案首頁 · Profile](https://jk0666.github.io/repository.jk0666/Profile.html)
+[All add-ons](https://jk0666.github.io/repository.jk0666/) · [Project index](https://jk0666.github.io/repository.jk0666/Profile.html)
 
-Maintained by **JK666** · 维护者 **JK666**
+Maintained by **JK666**
