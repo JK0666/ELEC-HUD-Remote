@@ -1,39 +1,100 @@
 # ELEC HUD Remote
 
-Control Kodi and monitor playback from a phone or computer using a web browser. No separate app is required.
+**v1.4.3.2 · CoreELEC / LibreELEC**
 
-## Features
+用手機查看幀率、掉幀和緩衝情況，毋須長開 Hades 的畫面資訊欄（OSD），減少額外繪圖負擔。
 
-- Browse Kodi and Emby libraries and access cloud storage.
-- Manage the music queue and switch between devices.
-- View playback details and the live music spectrum on supported devices.
-- Monitor CPU, GPU and memory usage.
+[介紹 · Overview](https://jk0666.github.io/repository.jk0666/ELEC-HUD-Remote.html) · [插件庫 · Add-ons](https://jk0666.github.io/repository.jk0666/) · [歷史版本 · History](https://jk0666.github.io/repository.jk0666/ELEC-HUD-Remote.html#history)
 
-**Interface languages** · English, Traditional Chinese, Simplified Chinese
+## 下載 · Download
 
----
+**[ELEC HUD Remote ↓](https://jk0666.github.io/repository.jk0666/service.le.monitor/service.le.monitor-1.4.3.2.zip)** · [Roon 插件 · Roon add-on](https://jk0666.github.io/repository.jk0666/Roon-Remote-for-Kodi.html)
 
-## 简体中文
+## 使用指南 · Setup
 
-通过手机或计算机浏览器遥控 Kodi 并实时查看播放状态，无需安装独立应用。
+<details open>
+<summary><strong>繁體中文</strong></summary>
+
+1. 在 Kodi 從插件庫安裝 **ELEC Hud Monitor**，或選「從 ZIP 檔案安裝」。
+2. 手機或電腦連上同一個可信內網，在瀏覽器輸入 `http://主機IP:8766`。毋須另裝 App。請勿將此連接埠開放至互聯網。
 
 ### 主要功能
 
-- 浏览 Kodi 和 Emby 媒体库，访问网盘。
-- 管理音乐待播列表，切换播放设备。
-- 查看播放信息，并在支持的设备上显示实时音乐频谱。
-- 监测 CPU、GPU 和内存使用情况。
+- 查看播放資訊、CPU、GPU 和記憶體用量。實際讀數視硬件和驅動而定。
+- 瀏覽 Kodi、Emby 媒體庫及網盤，管理音樂待播清單，切換播放裝置。
+- 配合 Roon 插件遙控音樂，亦支援 Harmony 控制。
 
-**界面语言** · 英语、繁体中文、简体中文
+**即時音樂頻譜** · 隨附模組僅適用於 CoreELEC 21 ARMv7 及 LibreELEC 22 x86-64。
+
+**測試及用戶回饋機型** · Intel NUC 11、MINISFORUM UM780 XTX、Ugoos AM6B+、RK3588／RK3588S、PS5。各機型驗證範圍不同。
+
+</details>
+
+<details>
+<summary><strong>简体中文</strong></summary>
+
+用手机查看帧率、掉帧和缓冲情况，无需一直开启 Hades 的屏幕信息栏（OSD），减轻额外渲染负担。
+
+1. 在 Kodi 从插件库安装 **ELEC Hud Monitor**，或选择「从 ZIP 文件安装」。
+2. 手机或电脑接入同一可信局域网，在浏览器输入 `http://主机IP:8766`。无需另装应用。请勿将此端口开放至互联网。
+
+### 主要功能
+
+- 查看播放信息、CPU、GPU 和内存使用情况。实际读数取决于硬件和驱动。
+- 浏览 Kodi、Emby 媒体库及网盘，管理音乐待播列表，切换播放设备。
+- 配合 Roon 插件遥控音乐，也支持 Harmony 控制。
+
+**实时音乐频谱** · 内置模块仅适用于 CoreELEC 21 ARMv7 及 LibreELEC 22 x86-64。
+
+**测试及用户反馈机型** · Intel NUC 11、MINISFORUM UM780 XTX、Ugoos AM6B+、RK3588／RK3588S、PS5。各机型验证范围不同。
+
+</details>
+
+<details>
+<summary><strong>English</strong></summary>
+
+Check frame rate, dropped frames and buffering on your phone. Keeping the Hades on-screen display off reduces its rendering overhead.
+
+1. Install **ELEC Hud Monitor** from the Kodi repository or choose **Install from zip file**.
+2. On a phone or computer on the same trusted LAN, open `http://DEVICE-IP:8766` in a browser. No separate app is required. Keep this port off the public internet.
+
+### Features
+
+- View playback details and CPU, GPU and memory usage. Metrics depend on hardware and drivers.
+- Browse Kodi and Emby libraries, access cloud storage, manage the music queue and switch devices.
+- Control Roon through the companion add-on or use Harmony controls.
+
+**Live music spectrum** · The bundled module targets CoreELEC 21 ARMv7 and LibreELEC 22 x86-64 only.
+
+**Tested or reported by users** · Intel NUC 11, MINISFORUM UM780 XTX, Ugoos AM6B+, RK3588/RK3588S and PS5. Test coverage varies by device.
+
+</details>
+
+介面語言 · English / 繁體中文 / 简体中文
+
+<details>
+<summary><strong>畫面預覽 · Screenshots</strong></summary>
+
+**遙控與系統監控 · Remote and hardware**
+
+<a href="screenshots/remote.png"><img src="screenshots/remote.png" alt="遙控與系統監控 · Remote and hardware" width="320"></a>
+
+**播放與 Dolby Vision · Playback**
+
+<a href="screenshots/playback.png"><img src="screenshots/playback.png" alt="播放與 Dolby Vision · Playback" width="320"></a>
+
+**音樂與即時頻譜 · Music spectrum**
+
+<a href="screenshots/music.png"><img src="screenshots/music.png" alt="音樂與即時頻譜 · Music spectrum" width="320"></a>
+
+**網盤 · Cloud storage**
+
+<a href="screenshots/cloud.png"><img src="screenshots/cloud.png" alt="網盤 · Cloud storage" width="320"></a>
+
+</details>
 
 ---
 
-## Screenshots · 界面预览
-
-| Remote Control & System Monitoring<br>遥控与系统监控 | Playback & Dolby Vision Monitoring<br>播放与杜比视界监控 | Music Playback & Live Spectrum<br>音乐播放与实时频谱 | Cloud Storage<br>网盘管理 |
-| :---: | :---: | :---: | :---: |
-| [![Remote Control & System Monitoring](screenshots/remote.png)](screenshots/remote.png) | [![Playback & Dolby Vision Monitoring](screenshots/playback.png)](screenshots/playback.png) | [![Music Playback & Live Spectrum](screenshots/music.png)](screenshots/music.png) | [![Cloud Storage](screenshots/cloud.png)](screenshots/cloud.png) |
-
----
+[返回插件庫 · All add-ons](https://jk0666.github.io/repository.jk0666/) · [專案首頁 · Profile](https://jk0666.github.io/repository.jk0666/Profile.html)
 
 Maintained by **JK666** · 维护者 **JK666**
