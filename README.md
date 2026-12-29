@@ -1,6 +1,6 @@
 # ELEC HUD Remote
 
-**v1.5.0 · CoreELEC / LibreELEC**
+**v1.5.1 · CoreELEC / LibreELEC**
 
 Monitor Kodi playback from a phone or computer. Check frame rate, dropped frames and buffering without keeping the Hades on-screen display open, reducing GPU overhead.
 
@@ -8,7 +8,7 @@ Monitor Kodi playback from a phone or computer. Check frame rate, dropped frames
 
 ## Download
 
-**[ELEC HUD Remote ↓](https://jk0666.github.io/repository.jk0666/service.le.monitor/service.le.monitor-1.5.0.zip)** · [Roon add-on](https://jk0666.github.io/repository.jk0666/Roon-Remote-for-Kodi.html)
+**[ELEC HUD Remote ↓](https://jk0666.github.io/repository.jk0666/service.le.monitor/service.le.monitor-1.5.1.zip)** · [Roon add-on](https://jk0666.github.io/repository.jk0666/Roon-Remote-for-Kodi.html)
 
 <details>
 <summary><strong>简体中文</strong></summary>
@@ -18,7 +18,13 @@ Monitor Kodi playback from a phone or computer. Check frame rate, dropped frames
 1. 在 Kodi 从插件库安装 **ELEC Hud Monitor**，或选择「从 ZIP 文件安装」。
 2. 手机或电脑接入同一可信局域网，在浏览器输入 `http://主机IP:8766`。无需另装应用。请勿将此端口开放至互联网。
 
-### 1.5.0 更新
+### 1.5.1 更新
+
+- 双显卡按实际输出识别 NVIDIA 或核显。分开显示 GPU 与 NVDEC 负载，缺少可靠读数时显示「—」。
+- 改善 CD2 ISO 续播及切换影片，连按同一项只启动一次。
+- 加强 Emby 动态分库、多版本及蓝光播放列表识别，改善繁简搜索及海报信息。
+- 更新亮度记录、画质状态及 Intel 功耗显示。
+- 支持 CoreELEC 及 LibreELEC，按驱动提供读数。本版使用 CE／LE 副本及 790 Pro 双显卡诊断数据验证，RTX 5060 显卡坞尚待实机确认。
 
 Hades 3.0 支持实时切换超分。DV 暗部与高光、HDR10 映射亮度与高光细节在确认后于下次播放生效。HDR10 直通不受影响。媒体库、Emby 和 Roon 各保留最近五个不同的搜索词。
 
@@ -42,7 +48,13 @@ Hades 3.0 支持实时切换超分。DV 暗部与高光、HDR10 映射亮度与�
 1. 在 Kodi 從插件庫安裝 **ELEC Hud Monitor**，或選「從 ZIP 檔案安裝」。
 2. 手機或電腦連上同一個可信內網，在瀏覽器輸入 `http://主機IP:8766`。毋須另裝 App。請勿將此連接埠開放至互聯網。
 
-### 1.5.0 更新
+### 1.5.1 更新
+
+- 雙顯卡按實際輸出辨認 NVIDIA 或內顯。分開顯示 GPU 與 NVDEC 負載，無可靠讀數時顯示「—」。
+- 改善 CD2 ISO 續播及切換影片，連按同一項只啟動一次。
+- 加強 Emby 動態分庫、多版本及藍光播放清單辨識，改善繁簡搜尋及海報資訊。
+- 更新亮度記錄、畫質狀態及 Intel 功耗顯示。
+- 支援 CoreELEC 及 LibreELEC，按驅動提供讀數。本版以 CE／LE 副本及 790 Pro 雙顯卡診斷資料驗證，RTX 5060 顯卡塢尚待實機確認。
 
 Hades 3.0 支援即時切換超分。DV 暗部與高光、HDR10 映射亮度與高光細節在確認後於下次播放生效。HDR10 直通不受影響。媒體庫、Emby 及 Roon 各保留最近五個不同的搜尋詞。
 
@@ -58,7 +70,13 @@ Hades 3.0 支援即時切換超分。DV 暗部與高光、HDR10 映射亮度與�
 
 </details>
 
-## What’s new in 1.5.0
+## What’s new in 1.5.1
+
+- HUD identifies the active output on systems with integrated and NVIDIA graphics. GPU and NVDEC loads are shown separately. Unavailable readings show “—”.
+- Improves CD2 ISO resume and switching videos. Repeated taps share the same pending request.
+- Improves Emby dynamic library, edition and Blu-ray playlist matching, Chinese search and poster details.
+- Updates brightness history, picture status and Intel power readings.
+- Supports CoreELEC and LibreELEC. Readings depend on driver support. Tested with CE and LE copies and 790 Pro diagnostic data. Live RTX 5060 dock testing is pending.
 
 On Hades 3.0, switch upscaling live. Adjust Dolby Vision shadows and highlights or HDR10 brightness and highlight detail for the next playback. HDR10 passthrough bypasses mapping. Library, Emby and Roon each remember the last five distinct searches.
 
