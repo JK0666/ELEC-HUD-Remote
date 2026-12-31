@@ -1,6 +1,6 @@
 # ELEC HUD Remote
 
-**v1.5.1 · CoreELEC / LibreELEC**
+**v1.5.2 · CoreELEC / LibreELEC**
 
 Monitor Kodi playback from a phone or computer. Check frame rate, dropped frames and buffering without keeping the Hades on-screen display open, reducing GPU overhead.
 
@@ -8,7 +8,7 @@ Monitor Kodi playback from a phone or computer. Check frame rate, dropped frames
 
 ## Download
 
-**[ELEC HUD Remote ↓](https://jk0666.github.io/repository.jk0666/service.le.monitor/service.le.monitor-1.5.1.zip)** · [Roon add-on](https://jk0666.github.io/repository.jk0666/Roon-Remote-for-Kodi.html)
+**[ELEC HUD Remote ↓](https://jk0666.github.io/repository.jk0666/service.le.monitor/service.le.monitor-1.5.2.zip)** · [Roon add-on](https://jk0666.github.io/repository.jk0666/Roon-Remote-for-Kodi.html)
 
 <details>
 <summary><strong>简体中文</strong></summary>
@@ -17,6 +17,11 @@ Monitor Kodi playback from a phone or computer. Check frame rate, dropped frames
 
 1. 在 Kodi 从插件库安装 **ELEC Hud Monitor**，或选择「从 ZIP 文件安装」。
 2. 手机或电脑接入同一可信局域网，在浏览器输入 `http://主机IP:8766`。无需另装应用。请勿将此端口开放至互联网。
+
+### 1.5.2 更新
+
+- 改善剧集详情及同一 Emby 项目的多版本续播，减少重复跳转。挂载 ISO 保留原始路径。连续拖动进度条会合并操作，可立即确认。新增播放阶段、菜单状态及错误详情，修正部分设备无法下载诊断报告。
+- 已在 CE AM6B+ 验证 SMB ISO 及剧集连播，LE 本版只做离线验证。CD2 长文件名以模拟路径验证，原设备仍待确认。
 
 ### 1.5.1 更新
 
@@ -48,6 +53,11 @@ Hades 3.0 支持实时切换超分。DV 暗部与高光、HDR10 映射亮度与�
 1. 在 Kodi 從插件庫安裝 **ELEC Hud Monitor**，或選「從 ZIP 檔案安裝」。
 2. 手機或電腦連上同一個可信內網，在瀏覽器輸入 `http://主機IP:8766`。毋須另裝 App。請勿將此連接埠開放至互聯網。
 
+### 1.5.2 更新
+
+- 改善劇集詳情及同一 Emby 項目的多版本續播，減少重複跳轉。掛載 ISO 保留原始路徑。連續拖動進度條會合併操作，可立即確認。新增播放階段、選單狀態及錯誤詳情，修正部分裝置無法下載診斷報告。
+- 已在 CE AM6B+ 驗證 SMB ISO 及劇集連播，LE 本版只做離線驗證。CD2 長檔名以模擬路徑驗證，原裝置仍待確認。
+
 ### 1.5.1 更新
 
 - 雙顯卡按實際輸出辨認 NVIDIA 或內顯。分開顯示 GPU 與 NVDEC 負載，無可靠讀數時顯示「—」。
@@ -69,6 +79,11 @@ Hades 3.0 支援即時切換超分。DV 暗部與高光、HDR10 映射亮度與�
 **測試及用戶回饋機型** · Intel NUC 11、MINISFORUM UM780 XTX、Ugoos AM6B+、RK3588／RK3588S、PS5。各機型驗證範圍不同。
 
 </details>
+
+## What’s new in 1.5.2
+
+- Improved episode details and shared Emby resume across versions. Preserves mounted ISO paths and combines successive seeks with an option to confirm immediately. Shows playback stages, menus and errors. Fixed diagnostic downloads on affected devices.
+- Tested SMB ISO and episode transitions on CE AM6B+. Offline checks only for this LE build. Long CD2 filenames were simulated and still need testing on the affected device.
 
 ## What’s new in 1.5.1
 
